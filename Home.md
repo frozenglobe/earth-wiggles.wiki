@@ -1,0 +1,3 @@
+Welcome to the earth-wiggles wiki!
+
+This repository hosts the programs produced for the PhD...
