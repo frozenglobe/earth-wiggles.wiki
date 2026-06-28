@@ -29,4 +29,5 @@ and this is complicated by that some components will be '1' or '2' if not perfec
 * GB network hosted on BGS missing sensor data (and possibly response data)
 * PL network hosted on GEOFON
 * Temporary arrays, e.g. 7Y network hosted on UIB-NORSAR missing channel azimuth and dip
+
 Metadata changes, where the available channels are e.g. HH?, but in a previous download for some inexplicable reason the server returned LH?, and so when running metadata updates from an ObsPy inventory initialised by a get_stations call, the inv.select does not work
