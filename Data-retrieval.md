@@ -30,6 +30,12 @@ for key in sorted(URL_MAPPINGS.keys()):
     print("{0:<11} {1}".format(key,  URL_MAPPINGS[key]))
 ```
 
+## ObsPy quirks/things to be careful about
+For a `Trace` object `tr`,
+* Writing as SAC file (`tr.write(path, format='SAC')`) automatically creates SAC headers. 
+* This is accessed in ObsPy once the trace is read in again (`tr = read(path)[0]`) by `tr.stats.sac`
+* `tr.stats` always takes precedence over `tr.stats.sac`, if they share common fields (e.g. sampling rate). So updating `tr.stats.sac.delta` without updating `tr.stats.sampling_rate` will nullify the change.
+
 
 * `UTCDateTime` is necessary for methods such as `Client.get_waveforms()`
 * `Stream` objects are containers for `Trace` objects. 
