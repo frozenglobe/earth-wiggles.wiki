@@ -5,6 +5,10 @@
 5. Known issues with station inventories
 6. What happens to the data next?
 
+Old code is slow and ObsPy infrastructure has changed. Also Python 2 is deprecated at this point. 
+
+# `prepropipe.py` - a scalable, modular multiprocessing pipeline in Python
+
 # Response removal
 * Basically a transfer function which translates the count recorded on the seismometers, to real displacement/velocity/acceleration
 * Seismometers are usually either accelerometers or record velocity
