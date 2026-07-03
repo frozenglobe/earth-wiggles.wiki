@@ -7,7 +7,7 @@
 7. Parallelisation and why it is not necessarily a good thing
 8. What about station inventories?
 
-# utils.py
+# `utils.py`
 Contains many useful custom functions.
 
 
